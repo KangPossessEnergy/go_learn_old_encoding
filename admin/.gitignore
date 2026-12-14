@@ -1,6 +1,0 @@
-**/data/
-**/node_modules/
-**/dist/
-*.tsbuildinfo
-/web/src/.umi/
-/web/src/.umi-*/
