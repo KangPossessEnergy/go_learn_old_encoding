@@ -5,6 +5,7 @@ import "fmt"
 func main() {
 
 	case1() //为什么需要条件判断
+	case2()
 }
 
 /*
@@ -23,5 +24,12 @@ func case1() {
 		fmt.Println("账户余额不足")
 	} else {
 		fmt.Println("允许提现")
+	}
+}
+
+func case2() {
+	age := 18
+	if age > 18 {
+		fmt.Println("成年人")
 	}
 }
