@@ -6,7 +6,9 @@ import "fmt"
 func main() {
 
 	// case1()
-	case2()
+	// case2()
+	// case3()
+	case4()
 
 }
 
@@ -44,5 +46,41 @@ func case2() {
 	fmt.Println("数组内容", nums)
 	fmt.Println("数组长度", len(nums))
 	fmt.Println("数组容量", cap(nums))
+
+}
+
+// 普通for循环遍历
+func case3() {
+
+	scores := [5]int{85, 90, 78, 95, 88}
+
+	for i := 0; i < len(scores); i++ {
+		fmt.Printf("索引：%d,分数:%d\n", i, scores[i])
+	}
+
+	// for range 遍历
+	for index, score := range scores {
+		fmt.Printf("索引：%d,分数:%d\n", index, score)
+	}
+
+}
+
+// for range 遍历
+func case4() {
+	scores := [5]int{85, 90, 78, 95, 88}
+	// for range 遍历
+	for index, score := range scores {
+		fmt.Printf("索引：%d,分数:%d\n", index, score)
+	}
+
+	//如果只需要元素值，可以使用 _ 忽略索引。
+	for _, value := range scores {
+		fmt.Println(value)
+	}
+
+	//如果只需要索引，可以省略第二个变量。
+	for index := range scores {
+		fmt.Println(index)
+	}
 
 }
