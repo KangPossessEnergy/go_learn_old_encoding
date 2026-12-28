@@ -5,7 +5,8 @@ import "fmt"
 // 数组的基本操作
 func main() {
 
-	case1()
+	// case1()
+	case2()
 
 }
 
@@ -31,4 +32,17 @@ func case1() {
 	fmt.Println(books[0])
 	//访问最后一个元素
 	fmt.Println(books[len(books)-1])
+}
+
+// 2 获取数组长度和容量
+func case2() {
+	//len()：获取长度
+	//cap()：获取容量
+
+	nums := [5]int{10, 20}
+
+	fmt.Println("数组内容", nums)
+	fmt.Println("数组长度", len(nums))
+	fmt.Println("数组容量", cap(nums))
+
 }
