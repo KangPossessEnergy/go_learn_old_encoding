@@ -20,7 +20,7 @@ func case1() {
 	//访问最后一个元素
 	// last := nums[len(nums)-1]
 
-	//实际开发中,需要考虑切片为空的情况
+	//实际开发中,需要考虑切片为空的情况。否则可能发生下标越界。
 	if len(nums) > 0 {
 		last := nums[len(nums)-1]
 		fmt.Println(last)
