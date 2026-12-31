@@ -1,9 +1,15 @@
 package main
 
-import "fmt"
-
 func main() {
 
-	fmt.Println("case 模版")
+	case1()
+	case2()
+}
+
+func case1() {
+
+}
+
+func case2() {
 
 }
