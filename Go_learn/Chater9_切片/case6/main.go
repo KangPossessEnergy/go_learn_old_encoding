@@ -6,11 +6,11 @@ import (
 )
 
 func main() {
-	case1()
-	case2()
-	case3()
-	case4()
-	case5()
+	// case1()
+	// case2()
+	// case3()
+	// case4()
+	// case5()
 	case6()
 }
 
@@ -90,28 +90,28 @@ func case6() {
 	nums := []int{30, 10, 50, 20, 40}
 
 	// 判断元素是否存在
-	fmt.Println(slices.Contains(nums, 20))
+	fmt.Println(slices.Contains(nums, 20)) //true
 
 	// 查找元素下标
-	fmt.Println(slices.Index(nums, 50))
+	fmt.Println(slices.Index(nums, 50)) //2
 
 	// 升序排序
 	slices.Sort(nums)
-	fmt.Println(nums)
+	fmt.Println(nums) //[10 20 30 40 50]
 
 	// 删除下标为 2 的元素
 	nums = slices.Delete(nums, 2, 3)
-	fmt.Println(nums)
+	fmt.Println(nums) //[10 20 40 50]
 
 	// 插入元素
 	nums = slices.Insert(nums, 2, 30)
-	fmt.Println(nums)
+	fmt.Println(nums) //[10 20 30 40 50]
 
 	// 反转切片
 	slices.Reverse(nums)
-	fmt.Println(nums)
+	fmt.Println(nums) //[50 40 30 20 10]
 
 	// 复制切片
 	newNums := slices.Clone(nums)
-	fmt.Println(newNums)
+	fmt.Println(newNums) //[50 40 30 20 10]
 }
