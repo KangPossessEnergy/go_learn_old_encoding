@@ -2,18 +2,16 @@ package main
 
 import "fmt"
 
-// 为什么要学指针？
+// 指针
+// 指针是一种数据类型，用于存储某个变量的内存地址
+//
+//	&：获取变量的地址
 func main() {
-	case1()
-}
+	a := 100
 
-func case1() {
-	money := 100
-	changeMoney(money)
+	//指针变量
+	p := &a
 
-	fmt.Println(money)
-}
-
-func changeMoney(money int) {
-	money = 200
+	fmt.Println(a)
+	fmt.Println(p)
 }
