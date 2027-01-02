@@ -4,6 +4,8 @@ func main() {
 	getUser()
 	createOrder()
 	calculatePrice()
+	checkPermission()
+	updateBookStock()
 }
 
 func getUser() {}
