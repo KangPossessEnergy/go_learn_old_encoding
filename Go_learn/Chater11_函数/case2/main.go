@@ -1,5 +1,6 @@
 package main
 
+// 函数命名规范
 func main() {
 	getUser()
 	createOrder()
